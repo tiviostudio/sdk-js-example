@@ -12,7 +12,7 @@
   "dependencies": {
     "@tivio/sdk-js": "2.4.2",
     "@types/node": "^14.14.37",
-    "firebase": "8.10.1",
+    "firebase": "10.9.0",
     "mobx": "^6.2.0",
     "vast-client": "^3.1.1",
     "webpack": "^5.32.0",
