@@ -15,7 +15,7 @@
     "firebase": "8.10.1",
     "mobx": "^6.2.0",
     "vast-client": "^3.1.1",
-    "webpack": "^5.32.0",
+    "webpack": "^5.104.1",
     "webpack-cli": "^4.6.0",
     "webpack-merge": "^5.7.3",
     "xml2js": "^0.4.23"
